@@ -443,8 +443,8 @@ export default function App() {
   return (
     <div className="app">
       <header>
-        <h1>Inventory & Order Management</h1>
-        <p>Manage products, customers, orders, and real-time inventory tracking</p>
+        <h1>StockFlow Inventory Management System</h1>
+        <p>Manage products, customers, orders and inventory operations efficiently.</p>
       </header>
 
       <nav className="tabs">
